@@ -121,3 +121,12 @@ Keys live outside the repo in 0600 files. No keys or secrets are in this repo.
 ## Round 4
 
 The final round-4 report (data up to 09:20 CEST 26 Sep) is [here](https://github.com/STP-KAS/tn10-storm-2026-09-26-r4).
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
